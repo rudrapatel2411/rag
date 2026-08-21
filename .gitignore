@@ -1,0 +1,21 @@
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Data
+data/knowledge_base.json
+data/knowledge_base.txt
+temp_*.wav
+temp_*.mp3
+benchmark_results.json
